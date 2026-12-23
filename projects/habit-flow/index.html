@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Organize seus hábitos e acompanhe sua rotina diária."><title>HabitFlow — Seus hábitos</title><link rel="stylesheet" href="style.css"><script defer src="model.js"></script><script defer src="app.js"></script></head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header class="header"><a class="brand" href="#main"><span class="mark" aria-hidden="true">✓</span> HabitFlow</a><span class="date" id="date"></span></header>
+<main id="main" class="wrap">
+  <section class="intro"><div><p class="eyebrow">Sua rotina</p><h1>Um hábito de cada vez.</h1><p>Pequenas ações, todos os dias.</p></div><div class="progress-card"><div><p>Progresso de hoje</p><strong id="progress-text">0 de 0</strong></div><div class="ring" id="ring"><span id="percentage">0%</span></div></div></section>
+  <div class="layout">
+    <section class="panel"><div class="heading"><h2>Meus hábitos</h2><span id="count"></span></div><label class="search-label">Buscar hábitos<input id="search" type="search" placeholder="Ex.: estudar"></label><div class="filters" aria-label="Filtrar hábitos"><button data-filter="all" aria-pressed="true">Todos</button><button data-filter="pending" aria-pressed="false">Pendentes</button><button data-filter="done" aria-pressed="false">Concluídos</button></div><ul id="habits" class="habits"></ul><p id="empty" class="empty" hidden></p></section>
+    <aside><section class="panel"><h2>Novo hábito</h2><form id="add-form"><label>Nome<input id="name" maxlength="70" required placeholder="Ex.: estudar JavaScript" autocomplete="off"></label><label>Categoria<select id="category"><option>Estudo</option><option>Saúde</option><option>Pessoal</option><option>Trabalho</option><option>Outros</option></select></label><button type="submit" class="primary">Adicionar hábito</button></form><p id="message" role="status"></p></section><section class="panel week"><h2>Últimos 7 dias</h2><p>Hábitos concluídos por dia.</p><div id="week" class="week-bars"></div></section></aside>
+  </div><p class="foot">Salvo neste navegador. A conclusão é individual para cada dia.</p>
+</main>
+<template id="habit-template"><li class="habit"><label class="habit-check"><input type="checkbox"><span><strong class="habit-name"></strong><small class="habit-category"></small></span></label><button type="button" class="remove">Excluir</button></li></template>
+</body></html>
